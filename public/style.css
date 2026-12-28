@@ -69,6 +69,7 @@ main > .cover {
   justify-self: center;
   width: var(--wide);
   height: var(--tall);
+  clip-path: inset(0 0 5%); /* without this, some screens draw a faint line where the photo ends */
   -webkit-mask: linear-gradient(#000 52%, transparent 90%), linear-gradient(90deg, transparent, #000 13% 87%, transparent);
   -webkit-mask-composite: source-in;
   mask: linear-gradient(#000 52%, transparent 90%) intersect, linear-gradient(90deg, transparent, #000 13% 87%, transparent);
