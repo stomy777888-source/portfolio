@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sattam Alharbi | Software developer in Riyadh</title>
+  <meta name="description" content="Projects by Sattam Alharbi: a smart hospital queue you can try yourself, a graduation project registration system, and an ambulance fleet board.">
+  <link rel="canonical" href="https://sattam-alharbi.onrender.com/en/">
+  <link rel="alternate" hreflang="ar" href="https://sattam-alharbi.onrender.com/">
+  <link rel="alternate" hreflang="en" href="https://sattam-alharbi.onrender.com/en/">
+
+  <!-- The card that LinkedIn and WhatsApp show under the link -->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Sattam Alharbi, software developer in Riyadh">
+  <meta property="og:description" content="I build web systems you can open and try yourself.">
+  <meta property="og:url" content="https://sattam-alharbi.onrender.com/en/">
+  <meta property="og:image" content="https://sattam-alharbi.onrender.com/img/card-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/plex-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/plex-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Sections of this page">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+</header>
+
+<main>
+  <section class="cover">
+    <h1><span>Sattam</span> <span>Alharbi</span></h1>
+    <img src="/img/portrait.webp" srcset="/img/portrait-small.webp 560w, /img/portrait.webp 854w" sizes="(max-width: 50rem) 75vw, 34rem"
+         width="854" height="1160" fetchpriority="high" alt="Portrait of Sattam Alharbi in a white thobe and a red shemagh">
+    <div class="intro">
+      <p>Software developer in Riyadh.<br>I build web systems you can open and try yourself.</p>
+      <div class="buttons">
+        <a class="button main" href="https://smart-queue-sattam.onrender.com/demo">Try my latest project</a>
+        <a class="button" href="/cv/Sattam-Alharbi-CV-EN.pdf">My CV</a>
+      </div>
+      <p class="waking" role="status" hidden>The demo is waking up. Give it a minute.</p>
+    </div>
+  </section>
+
+  <section id="projects" aria-label="Projects">
+    <article>
+      <div class="demo">
+        <picture>
+          <source media="(max-width: 43.75rem)" srcset="/img/queue-en-phone.webp" width="800" height="1340">
+          <img src="/img/queue-en.webp" width="1680" height="700" alt="The employee presses Next, the waiting room screen shows number B007, and the patient’s phone says: It’s your turn, room 1.">
+        </picture>
+        <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true">
+          <source media="(max-width: 43.75rem)" src="/video/queue-en-phone.mp4" type="video/mp4">
+          <source src="/video/queue-en.mp4" type="video/mp4">
+        </video>
+        <button type="button" hidden data-play="Play the film" data-pause="Pause the film" aria-label="Play the film">
+          <svg class="play" width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M5 2.5v13L15.5 9z"/></svg>
+          <svg class="pause" width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M4 3h3.5v12H4zM10.5 3H14v12h-3.5z"/></svg>
+        </button>
+      </div>
+
+      <div class="title">
+        <div>
+          <h2>Smart queue for hospitals</h2>
+          <p class="soft">Patients take a number on their own phone. When an employee calls one, every screen changes at the same moment. Built with Laravel&nbsp;13.</p>
+        </div>
+        <p class="links">
+          <a class="button main" href="https://smart-queue-sattam.onrender.com/demo">Try it now</a>
+          <a href="https://github.com/stomy777888-source/smart-queue" aria-label="Smart queue on GitHub">GitHub</a>
+        </p>
+      </div>
+
+      <ul class="facts">
+        <li>
+          <h3>Live updates</h3>
+          <p class="soft">A WebSocket message goes out, and the patient’s phone and the waiting room screen change in under a second.</p>
+        </li>
+        <li>
+          <h3>No number given twice</h3>
+          <p class="soft">I made 8 programs take 480 numbers at the same time. Every number came out once.</p>
+        </li>
+        <li>
+          <h3>Expected wait</h3>
+          <p class="soft">Worked out from the last 20 visits. On 60 days of made-up data it was within 10 minutes for 90% of patients.</p>
+        </li>
+        <li>
+          <h3>85 automated tests</h3>
+          <p class="soft">They run after every change, and the change goes online only if all of them pass.</p>
+        </li>
+      </ul>
+    </article>
+
+    <div class="pair">
+      <article>
+        <picture>
+          <source media="(max-width: 43.75rem)" srcset="/img/graduation-phone.webp" width="1075" height="915">
+          <img src="/img/graduation.webp" width="1440" height="960" loading="lazy" alt="The supervisor’s board, in Arabic: a button that places students by GPA, and the students in each project.">
+        </picture>
+        <div class="title">
+          <div>
+            <h2>Graduation projects</h2>
+            <p class="soft">Students rank the projects they want, and the system places them by GPA. It was my graduation project at Umm Al-Qura University. I then rebuilt it from scratch in CodeIgniter&nbsp;4, with a REST API and 47 automated tests.</p>
+          </div>
+          <p class="links"><a href="https://github.com/stomy777888-source/graduation-project-registration" aria-label="Graduation projects on GitHub">GitHub</a></p>
+        </div>
+      </article>
+      <article>
+        <picture>
+          <source media="(max-width: 43.75rem)" srcset="/img/fleet-phone.webp" width="1075" height="1000">
+          <img src="/img/fleet.webp" width="1440" height="960" loading="lazy" alt="The readiness board, in Arabic: 8 of 10 vehicles in service, with one coloured block for each vehicle.">
+        </picture>
+        <div class="title">
+          <div>
+            <h2>Ambulance fleet</h2>
+            <p class="soft">Shows which ambulances are ready, which are out of service and for how long, and the history of each one. It began as a two-person project during my co-op training at King Abdullah Medical City. I then took it further on my own, with 45 automated tests.</p>
+          </div>
+          <p class="links"><a href="https://github.com/stomy777888-source/emergency-car" aria-label="Ambulance fleet on GitHub">GitHub</a></p>
+        </div>
+      </article>
+    </div>
+
+    <p class="tools">I built these with PHP, Laravel, CodeIgniter&nbsp;4, JavaScript, HTML, CSS, MySQL and Docker, and I test them with PHPUnit and GitHub&nbsp;Actions.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience and education</h2>
+    <ol class="steps">
+      <li>
+        <p class="soft"><time datetime="2025-09">Sep 2025</time> – <time datetime="2025-12">Dec 2025</time></p>
+        <div>
+          <h3>Technical co-op trainee</h3>
+          <p>King Abdullah Medical City, Makkah Healthcare Cluster</p>
+          <p class="soft">Helped build the ambulance fleet system from the ground up.</p>
+        </div>
+      </li>
+      <li>
+        <p class="soft"><time datetime="2024-06">Jun 2024</time> – <time datetime="2025-08">Aug 2025</time></p>
+        <div>
+          <h3>Human resources employee</h3>
+          <p>Al-Laheebi General Contracting Co.</p>
+          <p class="soft">Automated employee records, and turned attendance data into reports for management.</p>
+        </div>
+      </li>
+      <li>
+        <p class="soft"><time datetime="2022-10">Oct 2022</time> – <time datetime="2023-05">May 2023</time></p>
+        <div>
+          <h3>Sales representative</h3>
+          <p>Al-Laheebi General Contracting Co.</p>
+          <p class="soft">Negotiated with customers, handled the full sales cycle, and reported on the market and competitors.</p>
+        </div>
+      </li>
+      <li>
+        <p class="soft"><time datetime="2023-02">Feb 2023</time> – <time datetime="2026-01">Jan 2026</time></p>
+        <div>
+          <h3>Diploma in Programming and Computer Science</h3>
+          <p>Umm Al-Qura University</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Available for software developer jobs in Riyadh</h2>
+  <a class="mail" href="mailto:stomy777888@gmail.com">stomy777888@gmail.com</a>
+  <p class="links">
+    <a href="https://www.linkedin.com/in/sattam-alharbi">LinkedIn</a>
+    <a href="https://github.com/stomy777888-source">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>
